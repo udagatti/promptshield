@@ -1,0 +1,5 @@
+scikit-learn>=1.3
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2
+# optional: pip install datasets   (only for `evaluate --public <huggingface-id>`)
